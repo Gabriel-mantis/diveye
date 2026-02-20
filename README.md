@@ -2,7 +2,7 @@
 
 # DivEye
 
-This repo is an official implementation of DivEye for the paper *Diversity Boosts AI-Generated Text Detection* (accepted @ ICML, Data in Generative Models (DIG-BUG) '25). 
+This repo is an official implementation of DivEye for the paper *Diversity Boosts AI-Generated Text Detection* (accepted @ TMLR '26 ✨ & ICML, Data in Generative Models (DIG-BUG) '25). 
 
 > Official website for DivEye for demos & examples: https://diveye.vercel.app/
 > 
