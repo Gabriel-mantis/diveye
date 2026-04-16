@@ -1,0 +1,22 @@
+{
+  "name": "ibm-diveye",
+  "owner": {
+    "name": "IBM"
+  },
+  "metadata": {
+    "description": "AI-generated text detection using surprisal-based diversity features",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "diveye",
+      "description": "AI-generated text detection using surprisal-based diversity features (DivEye framework by IBM Research)",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "category": "ai-detection",
+      "keywords": ["ai-detection", "text-detection", "llm-detection", "surprisal", "xgboost", "ibm-research"],
+      "skills": ["./skills/diveye"]
+    }
+  ]
+}
